@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.ipynb_checkpoints/
+
+# Run artifacts (SAA logs, outputs, plots)
+logs/
+logs_csp/
+out/
+_quick_test/
+*.npz
+PAUSE.tag
+
+# Local data
+data/
+
+# Editors / OS
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

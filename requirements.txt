@@ -1,0 +1,11 @@
+# Core (all scripts)
+numpy>=1.24
+scipy>=1.10
+torch>=2.0
+pandas>=2.0
+statsmodels>=0.14
+matplotlib>=3.7
+
+# Optional: only needed to rebuild SEED from raw .mat (band-pass via mne.filter).
+# Not required when the pre-processed data/processed/seed.npz cache is present.
+mne>=1.0
